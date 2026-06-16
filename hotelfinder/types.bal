@@ -5,7 +5,7 @@ type Hotel record {|
     string city;
     decimal pricePerNight;
     float rating;
-    string[] amentities;
+    string[] amenities;
 |};
 
 type Availability record {|
