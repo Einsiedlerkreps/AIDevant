@@ -37,7 +37,7 @@ isolated function searchHotels(string city) returns Hotel[]{
 # + checkOut - Check-out date in YYYY-MM-DD format
 # + return - Availability result with totalPrice and nights
 @ai:AgentTool
-isolated function checkAvailability(string hotelId, string checkIn, string checkOut)
+isolated function checkAvailability(string hotelId, string checkIn, string checkOut) returns Availability {
     return {
         hotelId,
         hotelName: "Grand Plaza Hotel",
@@ -45,3 +45,4 @@ isolated function checkAvailability(string hotelId, string checkIn, string check
         totalPrice: 599.97,
         nights: 3
     };
+}
